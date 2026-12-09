@@ -1,0 +1,7 @@
+dataset,split,method,domain,episodes,macro_accuracy
+cluster,repeat0,spatial,speed,1888,0.02701271186440678
+cluster,repeat0,corrected,speed,1888,0.025953389830508475
+cluster,repeat1,spatial,speed,1888,0.02489406779661017
+cluster,repeat1,corrected,speed,1888,0.03072033898305085
+external,external40,spatial,speed,1196,0.1325
+external,external40,corrected,speed,1196,0.12592626949769808

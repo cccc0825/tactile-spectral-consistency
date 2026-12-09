@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "cluster",
+    "split": "repeat0",
+    "method": "spatial",
+    "stored": 0.02701271186440678,
+    "recomputed": 0.02701271186440678
+  },
+  {
+    "dataset": "cluster",
+    "split": "repeat0",
+    "method": "corrected",
+    "stored": 0.025953389830508475,
+    "recomputed": 0.025953389830508475
+  },
+  {
+    "dataset": "cluster",
+    "split": "repeat1",
+    "method": "spatial",
+    "stored": 0.02489406779661017,
+    "recomputed": 0.02489406779661017
+  },
+  {
+    "dataset": "cluster",
+    "split": "repeat1",
+    "method": "corrected",
+    "stored": 0.03072033898305085,
+    "recomputed": 0.03072033898305085
+  },
+  {
+    "dataset": "external",
+    "split": "external40",
+    "method": "spatial",
+    "stored": 0.1325,
+    "recomputed": 0.1325
+  },
+  {
+    "dataset": "external",
+    "split": "external40",
+    "method": "corrected",
+    "stored": 0.12592626949769808,
+    "recomputed": 0.12592626949769808
+  }
+]

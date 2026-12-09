@@ -1,0 +1,32 @@
+{
+  "historical_run": {
+    "started_utc": "2026-12-03T03:25:38.943991+00:00",
+    "ended_utc": "2026-12-03T03:28:21.876633+00:00",
+    "exit_code": 0,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+    "script_sha256": "fc52efff16679075e547508dc2981c36b0c5602f5944849134b44eeca5abd9cf",
+    "protocol_sha256": "af3419255b06c6598256ad1704e9f59c850a37b7ea2baf489738581923157f48",
+    "wall_seconds": 162.9333435408771
+  },
+  "verification_from_existing_processed_inputs": {
+    "started_utc": "2026-12-09T04:17:08.334389+00:00",
+    "ended_utc": "2026-12-09T04:17:13.111038+00:00",
+    "exit_code": 0,
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.14 (main, Aug 14 2026, 15:24:41) [Clang 22.1.3 ]",
+    "script_sha256": "e19720eec2ce920d2d65185f3bd1964920a9c588b4a952c48f4bd5ccb8ea8237",
+    "protocol_sha256": "323d4c2e35fbf106ead4ca0c5c3a0ac8418dc9173d78c0eba109516e6403ef2e",
+    "wall_seconds": 4.776675708824769
+  },
+  "successful_rebuild_checks": 125,
+  "byte_identical_outputs": {
+    "per_specimen.csv": "4349fcbada5dbfc8cdce3f651fe9331e52b165d89e3fa059466f84b1acb637d6",
+    "summary.csv": "325c5915635d44cabce127767600b4b862b790248e1f8fc2320735747fd9fcfc",
+    "spectral_means.npz": "048b59cf18810dc5badcbb58f68a64015bbdd6c1e2913f5c0ec7ed16ed08f2cb",
+    "membership.json": "821e87d5dcbc1efb1679cbf1783240b076bb2e8e249ec96b702d5ffee1b04cfc",
+    "score_checks.json": "382429603ce99af414f4f62a8730fa95e722e6534b7a83beb8da53fdaf213f8b"
+  }
+}
